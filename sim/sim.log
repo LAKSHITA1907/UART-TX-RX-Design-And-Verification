@@ -1,0 +1,56 @@
+================================
+ UART VERIFICATION STARTED
+================================
+
+--- DIRECTED DATA TEST ---
+PASS: Sent=55 Received=55
+PASS: Sent=aa Received=aa
+PASS: Sent=00 Received=00
+PASS: Sent=ff Received=ff
+PASS: Sent=a5 Received=a5
+
+--- RANDOM DATA TEST ---
+PASS: Sent=21 Received=21
+PASS: Sent=b7 Received=b7
+PASS: Sent=d8 Received=d8
+PASS: Sent=4f Received=4f
+PASS: Sent=bb Received=bb
+PASS: Sent=18 Received=18
+PASS: Sent=46 Received=46
+PASS: Sent=8d Received=8d
+PASS: Sent=1f Received=1f
+PASS: Sent=f8 Received=f8
+PASS: Sent=13 Received=13
+PASS: Sent=a9 Received=a9
+PASS: Sent=8d Received=8d
+PASS: Sent=51 Received=51
+PASS: Sent=6f Received=6f
+PASS: Sent=8b Received=8b
+PASS: Sent=1f Received=1f
+PASS: Sent=b4 Received=b4
+PASS: Sent=60 Received=60
+PASS: Sent=60 Received=60
+
+--- BACK-TO-BACK TEST ---
+PASS: Sent=11 Received=11
+PASS: Sent=22 Received=22
+PASS: Sent=33 Received=33
+PASS: Sent=44 Received=44
+PASS: Sent=55 Received=55
+Back-to-back sequence completed
+
+--- RESET DURING TRANSMISSION TEST ---
+PASS: TX reset during transmission
+PASS: Sent=96 Received=96
+
+--- FRAME ERROR TEST ---
+PASS: Frame error detected
+ UART VERIFICATION SUMMARY
+Total errors       : 0
+Data coverage      : 27.27%
+Frame coverage     : 100.00%
+
+ALL TESTS PASSED
+$finish called from file "testbench.sv", line 500.
+$finish at simulation time            104500000
+           V C S   S i m u l a t i o n   R e p o r t 
